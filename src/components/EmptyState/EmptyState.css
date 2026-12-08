@@ -1,0 +1,4 @@
+.empty-state{text-align:center;padding:65px 20px}
+.empty-state h2{font-family:'Playfair Display',serif;font-size:28px}
+.empty-state p{font-size:12px;color:var(--muted);margin:10px 0 22px}
+.empty-icon{font-size:32px;color:var(--orange);margin-bottom:12px}

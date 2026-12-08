@@ -1,0 +1,10 @@
+.auth-page{background:#f7f6f2;padding:65px 20px;display:flex;justify-content:center}
+.auth-card{width:100%;max-width:450px;background:white;padding:38px;border:1px solid var(--line);border-radius:5px;box-shadow:0 12px 35px #26372d0b}
+.auth-card h1{font-family:'Playfair Display',serif;font-size:34px;margin:0 0 5px}
+.muted{color:var(--muted);font-size:12px}
+.auth-card label,.address-form label{display:block;font-size:11px;font-weight:600;color:#526057;margin:17px 0}
+.auth-card input,.address-form input{display:block;width:100%;border:1px solid #dfe4dd;border-radius:3px;padding:12px;margin-top:7px;outline:none;font-size:12px}
+.auth-card input:focus,.address-form input:focus{border-color:#8b9d8c;box-shadow:0 0 0 3px #35483d12}
+.auth-switch{text-align:center;font-size:11px;margin:20px 0 0}
+.auth-switch a{color:#9b674b;font-weight:700}
+.form-error{background:#fff0ee;border:1px solid #f4d2ce;color:#a33e35;padding:10px 12px;border-radius:3px;font-size:11px;margin:12px 0}

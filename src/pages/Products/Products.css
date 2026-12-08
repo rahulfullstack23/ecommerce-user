@@ -1,0 +1,13 @@
+.page-container{padding-top:50px;padding-bottom:75px;min-height:55vh}
+.page-heading{margin-bottom:32px}
+.page-heading h1{font-size:40px}
+.compact-heading{margin-bottom:25px}
+.catalog-toolbar{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:25px;font-size:11px;color:var(--muted)}
+.filter-chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:white;color:#647067;padding:7px 13px;border-radius:30px;font-size:10px}
+.chip.active{background:var(--green);border-color:var(--green);color:white}
+.catalog-grid{row-gap:25px}
+.quantity-control{height:40px;border:1px solid var(--line);display:flex;align-items:center;gap:0}
+.quantity-control button{height:38px;width:36px;border:0;background:#f5f6f2;color:#39483e;display:grid;place-items:center}
+.quantity-control span{min-width:35px;text-align:center;font-size:12px}
+.success-message{color:#43824e;font-size:12px;margin-top:12px}
